@@ -1,23 +1,24 @@
 
 """
-sample tests
+Sample tests.
 """
 
 from django.test import SimpleTestCase
 
 from app import calc
 
+
 class CalcTests(SimpleTestCase):
-    """Test Calc module ."""
+    """Test Calc module."""
 
     def test_add_numbers(self):
-        """Tests adding numbers together"""
-        res =calc.add(5,6)
+        """Test adding numbers together."""
+        res = calc.add(5, 6)
 
-        self.assertEqual(res,11)
+        self.assertEqual(res, 11)
 
-    def test_substract_number(self):
-        """Tests substracting numbers """
-        res=calc.subtract(10,15)
+    def test_subtract_number(self):
+        """Test subtracting numbers."""
+        res = calc.subtract(10, 15)
 
-        self.assertEqual(res,5)
+        self.assertEqual(res, -5)

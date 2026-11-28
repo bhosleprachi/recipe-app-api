@@ -1,11 +1,14 @@
-""" 
-calculator function 
+
+"""
+Calculator functions.
 """
 
-def add(x, y):
-    """Add x and  y and retrun result ."""
-    return x+y 
 
-def subtract(x,y):
-    """substract x and y return result. """
-    return y-x
+def add(x, y):
+    """Add x and y and return the result."""
+    return x + y
+
+
+def subtract(x, y):
+    """Subtract y from x and return the result."""
+    return x - y
